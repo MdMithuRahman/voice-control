@@ -1,6 +1,6 @@
 {
-  "version": "1.3",
-  "file": "VoiceControlUpdate_1.3.exe",
-  "sha256": "4920727ef6296e77fbe5d459eb03430643a98975b1c1242333175207edd9eea8",
-  "notes": "One-click updates."
+  "version": "1.4",
+  "file": "VoiceControlUpdate_1.4.exe",
+  "sha256": "c05d7d39a16999ecc4f256bae4cd1b27e20403bf6dfaae51d36743aaa4a488e4",
+  "notes": "Stop and play songs by voice."
 }
